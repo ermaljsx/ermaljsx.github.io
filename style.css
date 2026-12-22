@@ -1,0 +1,160 @@
+/* Colours follow the animation: A blue, B orange, C green (Okabe-Ito). */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --card: #f6f8fa;
+  --line: #d0d7de;
+  --ink: #1f2328;
+  --soft: #59636e;
+  --link: #00568a;
+  --a: #0072b2;
+  --a-ink: #ffffff;
+  --b: #e69f00;
+  --b-ink: #1f2328;
+  --c: #009e73;
+  --c-ink: #0b1f18;
+  --before: #d5dbe1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --card: #0d1117;
+    --line: #30363d;
+    --ink: #f0f6fc;
+    --soft: #9da7b1;
+    --link: #79c0ff;
+    --a: #56b4e9;
+    --a-ink: #06202e;
+    --before: #30363d;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+a { color: var(--link); text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--b); outline-offset: 3px; border-radius: 3px; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--bg); padding: 0.5rem 0.75rem; }
+
+.hero, section, footer {
+  max-width: 70rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.15rem, 4vw, 2.5rem);
+}
+
+/* Opening */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+  padding-block: clamp(2.5rem, 8vw, 5.5rem) clamp(2rem, 6vw, 4rem);
+}
+h1 {
+  margin: 0;
+  font-size: clamp(2.9rem, 7vw, 4.9rem);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+.role { margin: 1rem 0 0; font-size: 1.3rem; }
+.lead { margin: 1.4rem 0 0; color: var(--soft); max-width: 34rem; }
+.links { display: flex; gap: 0.75rem; margin: 1.8rem 0 0; }
+.links a {
+  padding: 0.5rem 1.05rem;
+  border: 1.5px solid var(--line);
+  border-radius: 9px;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+.links a:hover { border-color: var(--a); }
+
+figure { margin: 0; }
+figcaption { color: var(--soft); font-size: 0.92rem; line-height: 1.55; }
+.layout {
+  padding: 1.1rem 1.1rem 1.15rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.layout img { display: block; width: 100%; height: auto; }
+.layout figcaption { margin-top: 0.6rem; padding-inline: 0.35rem; }
+
+/* Sections: a coloured slot label on the left, content on the right */
+section {
+  display: grid;
+  grid-template-columns: 12.5rem 1fr;
+  gap: 1.5rem 2.5rem;
+  padding-block: 3rem;
+  position: relative;
+}
+section::before {
+  content: "";
+  position: absolute;
+  inset: 0 clamp(1.15rem, 4vw, 2.5rem) auto;
+  border-top: 1px solid var(--line);
+}
+h2 { display: flex; align-items: center; gap: 0.7rem; margin: 0; height: 2.2rem; font-size: 1.1rem; }
+.tile {
+  display: grid;
+  place-items: center;
+  width: 2.7rem;
+  height: 2.1rem;
+  border-radius: 7px;
+  font-weight: 700;
+}
+.a { background: var(--a); color: var(--a-ink); }
+.b { background: var(--b); color: var(--b-ink); }
+.c { background: var(--c); color: var(--c-ink); }
+h3 { margin: 0 0 0.6rem; font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.012em; }
+section p { margin: 0 0 1rem; max-width: 42rem; }
+section p:last-child { margin-bottom: 0; }
+
+/* Deployed layout against optimal layout */
+.bars { max-width: 42rem; margin: 1.6rem 0; }
+.metric { margin-bottom: 1.15rem; }
+.metric p { margin: 0 0 0.35rem; font-weight: 600; }
+.bar {
+  display: flex;
+  justify-content: space-between;
+  width: var(--v);
+  margin-bottom: 0.3rem;
+  padding: 0.32rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.97rem;
+  font-variant-numeric: tabular-nums;
+}
+.before { background: var(--before); }
+.after { background: var(--a); color: var(--a-ink); }
+
+/* Experience */
+dl { margin: 0; }
+dl > div { display: grid; grid-template-columns: 11.5rem 1fr; gap: 0.2rem 1.5rem; padding-bottom: 1.15rem; }
+dl > div:last-child { padding-bottom: 0; }
+dt { color: var(--soft); font-variant-numeric: tabular-nums; }
+dd { margin: 0; max-width: 36rem; }
+
+.papers { margin: 0 0 1.2rem; padding: 0; list-style: none; max-width: 46rem; }
+.papers li { padding-bottom: 1rem; }
+cite { font-style: normal; font-weight: 600; }
+
+footer { padding-block: 0 3.5rem; }
+footer p { margin: 0; padding-top: 1.6rem; border-top: 1px solid var(--line); color: var(--soft); }
+
+@media (max-width: 54rem) {
+  .hero { grid-template-columns: 1fr; }
+  section { grid-template-columns: 1fr; padding-block: 2.25rem; }
+}
+@media (max-width: 36rem) {
+  dl > div { grid-template-columns: 1fr; }
+}
