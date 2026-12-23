@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ermal Belul, operations research scientist</title>
+<meta name="description" content="Operations research scientist, PhD. Optimization models for industrial decisions, checked against solver bounds, a second solver and orders the model has not seen.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Ermal Belul, operations research scientist">
+<meta property="og:description" content="I turn industrial decisions into optimization models and check that the answers hold.">
+<meta property="og:url" content="https://ermaljsx.github.io/">
+<meta property="og:image" content="https://ermaljsx.github.io/assets/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ermaljsx.github.io/">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ermal Belul",
+  "jobTitle": "Operations research scientist",
+  "url": "https://ermaljsx.github.io/",
+  "worksFor": {"@type": "Organization", "name": "5 Degrés"},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Université de Technologie de Compiègne"},
+  "sameAs": ["https://github.com/ermaljsx", "https://www.linkedin.com/in/ermal-belul"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to selected work</a>
+
+<header class="hero">
+  <div>
+    <h1>Ermal Belul</h1>
+    <p class="role">Operations research scientist, PhD</p>
+    <p class="lead">I turn industrial decisions into optimization models and check that the answers hold: against solver bounds, against a second solver, and on orders the model has not seen.</p>
+    <p class="links">
+      <a href="https://github.com/ermaljsx">GitHub</a>
+      <a href="https://www.linkedin.com/in/ermal-belul">LinkedIn</a>
+    </p>
+  </div>
+  <figure class="layout">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/layout-dark-still.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/layout-light-still.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/layout-dark.svg">
+      <img src="assets/layout-light.svg" width="566" height="312" alt="Animation: ten products swap storage slots until items ordered together sit close. Travel falls from 282 to 156.">
+    </picture>
+    <figcaption>Ten products, ten storage slots. Each swap shortens the travel between items that are ordered together. The last layout is compared with all 3,628,800 possible ones, and none is shorter. <a href="https://github.com/ermaljsx/ermaljsx/tree/main/banner">See the code</a>.</figcaption>
+  </figure>
+</header>
+
+<main>
+  <section id="work">
+    <h2><span class="tile a" aria-hidden="true">A</span>Selected work</h2>
+    <div>
+      <h3>Warehouse slots that can merge</h3>
+      <p>A warehouse decides which product goes in which slot. My model also decides the slot sizes, by merging neighbouring slots for products that need more room.</p>
+      <p>On a site with 1,543 products and 3,285 locations, I solved the full model to proven optimality with HiGHS (4.84 million binary variables, about one hour). I then compared the result with the layout the client had deployed.</p>
+      <figure class="bars">
+        <div class="metric">
+          <p>Cost index</p>
+          <div class="bar before" style="--v: 100%"><span>Deployed layout</span><b>100</b></div>
+          <div class="bar after" style="--v: 75.5%"><span>Optimal layout</span><b>75.5</b></div>
+        </div>
+        <div class="metric">
+          <p>Modelled handling energy</p>
+          <div class="bar before" style="--v: 100%"><span>Deployed layout</span><b>100</b></div>
+          <div class="bar after" style="--v: 88%"><span>Optimal layout</span><b>88.0</b></div>
+        </div>
+        <figcaption>Figures from my thesis, October 2026. They are computed on recorded data. The layout has not been installed.</figcaption>
+      </figure>
+      <p>The paper won the Best Graduate Student Paper Award at CIE53 in 2026.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2><span class="tile b" aria-hidden="true">B</span>Experience</h2>
+    <dl>
+      <div>
+        <dt>Since December 2026</dt>
+        <dd><strong>Researcher, 5 Degrés.</strong> Operations research, machine learning and AI.</dd>
+      </div>
+      <div>
+        <dt>2023 to 2026</dt>
+        <dd><strong>Industrial PhD, Savoye and UTC Heudiasyc.</strong> Storage assignment for automated warehouses. Thesis: Decision support tools for intralogistics under uncertainty. The tools were evaluated offline on recorded client data and delivered to Savoye.</dd>
+      </div>
+      <div>
+        <dt>Since 2024</dt>
+        <dd><strong>Teaching assistant, UTC.</strong> Tutorials and Python labs in graph theory and combinatorial optimization.</dd>
+      </div>
+      <div>
+        <dt>2024 to 2026</dt>
+        <dd><strong>Freelance data and AI work.</strong> Data pipelines on BigQuery, Databricks and dbt. Retrieval systems and tool-calling agents built on language models.</dd>
+      </div>
+      <div>
+        <dt>2023</dt>
+        <dd><strong>Operations research intern, Savoye.</strong> Exact storage assignment for 4,328 products and 5,020 locations, confirmed by a second solver.</dd>
+      </div>
+      <div>
+        <dt>2021 to 2022</dt>
+        <dd><strong>Data delivery engineer and project manager, Engage3, Tirana.</strong> Retail data pipelines in PostgreSQL, Python and JavaScript.</dd>
+      </div>
+      <div>
+        <dt>Degrees</dt>
+        <dd>PhD in operations research and computer science (UTC, 2026). Master 2 in statistical learning and optimization (UTC, 2023). Master's in software engineering (2023) and bachelor's in electronic engineering (2021), Polytechnic University of Tirana.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section id="publications">
+    <h2><span class="tile c" aria-hidden="true">C</span>Publications</h2>
+    <div>
+      <ul class="papers">
+        <li><cite>The Mergeable Storage Location Assignment Problem: A Flow-Based Decomposition with Energy and Carbon Accounting.</cite> CIE53, Abu Dhabi, 2026. Best Graduate Student Paper Award. <a href="https://www.cie2026.science/sections/I17/220">Abstract</a></li>
+        <li><cite>Storage Location Assignment with Mergeable Locations.</cite> ROADEF, Tours, 2026. <a href="https://hal.science/hal-05534864">HAL</a></li>
+        <li><cite>Optimizing Automated Warehouse Operations: A Novel Approach to the Correlated Storage Location Assignment Problem (CSLAP).</cite> IEEE SoSE, Tirana, 2025. <a href="https://ieeexplore.ieee.org/document/11083830">IEEE</a>, <a href="https://hal.science/hal-05464805">HAL</a></li>
+        <li><cite>Novel Approach to the Correlated Storage Location Assignment Problem (CSLAP) in Automated Warehouse Environments.</cite> ROADEF, Champs-sur-Marne, 2025. <a href="https://hal.science/hal-05464820">HAL</a></li>
+        <li><cite>Strategic Solutions for Warehouse Optimization: Tackling the Storage Location Assignment Problem.</cite> ROADEF, Amiens, 2024. <a href="https://hal.science/hal-04747824">HAL</a></li>
+        <li><cite>Optimizing Warehouse Storage: The Location Assignment Problem.</cite> ICITEE, Tirana, 2023. <a href="https://hal.science/hal-04333396">HAL</a></li>
+      </ul>
+      <p>I am first author on all six, with Marwane Bouznif, Dritan Nace and Antoine Jouglet.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>I work in English and French, with Python, SQL, C++, Gurobi, CPLEX, Hexaly, HiGHS, OR-Tools and Pyomo. The best way to reach me is <a href="https://www.linkedin.com/in/ermal-belul">LinkedIn</a>.</p>
+</footer>
+</body>
+</html>
